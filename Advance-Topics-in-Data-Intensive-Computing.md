@@ -11,8 +11,8 @@ This course serves as an opportunity to do a deep dive on recent technical advan
 
 ### Course Format
 The course will meet twice a week from 4:30 until 7:30.  The intention is that all activities that are not background reading will be conducted during the course meeting.  A typical course session will include:
-  1. (15 minutes) A presentation of the assigned reading (everyone will do this at least once) that covers the major breakthroughs of the paper and how they were achieved.  This should not be a review.
-  1. (30 minutes) Discussion questions: each student should prepare a question and plan to lead a 5 minute discussion about a specific topic of interest that arose in the paper.  This is an opportunity to criticize or praise
+  1. (15 minutes) A presentation of the assigned reading (everyone will do this at least once) that covers the major breakthroughs of the paper and how they were achieved.  This should not be a review of the paper.  Everyone will have read the paper. Instead it should highlight particularly deep, insightful, or important concepts and place this work in a larger context of related work, technology development and commercialization, and influence on subsequent approaches.
+  1. (30 minutes) Discussion questions: each student should prepare a question and plan to lead a 5 minute discussion about a specific topic of interest that arose in the paper.  This is an opportunity to criticize or praise, have an opinion.  Leading a five minute discussion can be difficult.  Prepare specific talking points and questions for the class.  Create a strategy to make your 5 minutes a success.  You should write your talking points and questions and will turn this in every class.
   1. (15 minutes) Collaborative course planning:  What to read next. What projects to do.
   1. (2 hours) Practicum, aka Petting Zoo: a team exercise in coding, configuration, testing, trying, and touching software or technology of interest.
 
