@@ -1,6 +1,6 @@
 ## (EN 600.624 and 601.723) Computer Science, Johns Hopkins University 
 
-### [Course Schedule](schedule.md)
+### [Course Schedule](https://github.com/randalburns/atidic-fall17/wiki/Course-Schedule,-Reading-and-Assignments)
 ### [Piazza](https://piazza.com/class/j6zkepwkfrt4k8)
 
 ### Course Description
