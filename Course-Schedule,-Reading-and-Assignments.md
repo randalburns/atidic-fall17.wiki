@@ -11,3 +11,4 @@
 ### (7 September 2017) Practical Deep Learning: How a combination of algorithms and GPUs rescued this tortured approach
   * _Reading_: 
       * [Hinton _et al._, ImageNet Classification with Deep Convolutional Neural Networks, NIPS 2012.](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks)
+  * _[RB Reading Notes]_
