@@ -5,6 +5,10 @@ Groups of two to three researchers will run deep learning on GPUs with the goal 
     * efficiency
   * exploring the ease of parameterizing and training different frameworks
 
+Each group will select a GPU-accelerated deep learning framework and do at least two tasks:
+  * Classify the [MNIST](http://yann.lecun.com/exdb/mnist/) data on a trained network to characterize performance.  Most frameworks will have the data available and a pre-trained network as an example.
+  * Train a network on the dataset of your choice to learn about how to parameterize and builds deep-learning networks.
+
 It is expected that teams will spend 6-8 hours of time in programming and preparing presentations.  This is a quick and dirty project and we expect to come up with informal results.  Do the best that you can.  You should plan on having 2 hours in class today, you should meet once independently, then you will have two hours on Thus. 9/14 (from 4:30 to 6:30) to finalize and prepare slides.  Presentations will be on Thurs. 9/14 from 6:30-8:00 pm. 
 
 ### Deliverables
