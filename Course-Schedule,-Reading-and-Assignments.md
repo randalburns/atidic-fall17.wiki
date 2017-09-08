@@ -15,5 +15,8 @@
 
 
 ### (12 September 2017) Tensor Processing Unit
+
+The roofline paper is background for performance evaluation of the TPU.
   * _Reading_: 
       * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
+      * [Williams _et al_. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, CACM](http://escholarship.org/uc/item/5tz795vq)
