@@ -11,4 +11,9 @@
 ### (7 September 2017) Practical Deep Learning: How a combination of algorithms and GPUs rescued this tortured approach
   * _Reading_: 
       * [Hinton _et al._, ImageNet Classification with Deep Convolutional Neural Networks, NIPS 2012.](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks)
-  * _Project 1_* [[Deep Learning on GPUs]]
+  * _Project 1_ [[Deep Learning on GPUs]]
+
+
+### (12 September 2017) Tensor Processing Unit
+  * _Reading_: 
+      * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
