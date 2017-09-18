@@ -21,10 +21,15 @@ The roofline paper is background for performance evaluation of the TPU.
       * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
       * [Williams _et al_. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, CACM](http://escholarship.org/uc/item/5tz795vq)
 
-### (12 September 2017) MxNet and Declarative v. Imperative
+### (18 September 2017) MxNet and Declarative v. Imperative
 
   * _Reading_: 
       * [Chen _et al_. MXNet: A Flexible and Efficient Machine Learning
 Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](https://arxiv.org/pdf/1512.01274.pdf.)
-      * [Hellerstein, J. The Declarative Imperative
-Experiences and Conjectures in Distributed Logic.  Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
+      * Read introduction of [Hellerstein, J. The Declarative Imperative
+Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
+
+### (20 September 2017) The Datalog Experience: Declarative v. Imperative
+
+  * _Reading_: 
+      * [Hellerstein, J. The Declarative Imperative: Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
