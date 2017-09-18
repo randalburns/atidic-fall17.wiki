@@ -25,7 +25,7 @@ The roofline paper is background for performance evaluation of the TPU.
 
   * _Reading_: 
       * [Chen _et al_. MXNet: A Flexible and Efficient Machine Learning
-Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](https://arxiv.org/pdf/1512.01274.pdf.)
+Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](https://arxiv.org/pdf/1512.01274.pdf)
       * Read introduction of [Hellerstein, J. The Declarative Imperative
 Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
 
