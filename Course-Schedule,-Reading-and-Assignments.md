@@ -21,7 +21,7 @@ The roofline paper is background for performance evaluation of the TPU.
       * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
       * [Williams _et al_. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, CACM](http://escholarship.org/uc/item/5tz795vq)
 
-### (18 September 2017) MxNet and Declarative v. Imperative
+### (19 September 2017) MxNet and Declarative v. Imperative
 
   * _Reading_: 
       * [Chen _et al_. MXNet: A Flexible and Efficient Machine Learning
@@ -29,7 +29,12 @@ Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](h
       * Read introduction of [Hellerstein, J. The Declarative Imperative
 Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
 
-### (20 September 2017) The Datalog Experience: Declarative v. Imperative
+### (21 September 2017) Parameter Server: An accelerated distributed framework for ML
 
   * _Reading_: 
-      * [Hellerstein, J. The Declarative Imperative: Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berkeley.edu/papers/sigrec10-declimperative.pdf)
+      * [M. Li et al. Scaling Distributed Machine Learning with the Parameter Server. OSDI, 2014.](https://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf)
+
+### (26 September 2017) Getting Big. HogWild!
+  * _Reading_: 
+      * [F. Niu et al. Hogwild!: A Lock-Free Approach to Parallelizing Stochastic
+Gradient Descent. NIPS, 2011.(https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
