@@ -37,4 +37,4 @@ Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berk
 ### (26 September 2017) Getting Big. HogWild!
   * _Reading_: 
       * [F. Niu et al. Hogwild!: A Lock-Free Approach to Parallelizing Stochastic
-Gradient Descent. NIPS, 2011.(https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
+Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
