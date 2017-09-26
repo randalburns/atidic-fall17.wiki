@@ -24,6 +24,7 @@ In your evaluation, focus on the end-to-end experiment management experience, pe
 
 ### (Thursday 28.09.2018, 20:00) Proposal Document
 Turn in a formattted PDF document that includes
+
     * Team members
     * Platforms/frameworks
     * Algorithm description
@@ -33,6 +34,7 @@ Turn in a formattted PDF document that includes
       * What metrics will you use to evaluate these aspects
     * Why this dataset/algorithm work well in this framework (1 paragraph)
     * What outcomes do you expect based on your current knowledge (1 paragraph)
+
 Randal will review these proposal and provide feedback by Friday 29.08.2018, 16:00.
 
 ### (TBD)  Presentations
