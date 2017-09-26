@@ -8,6 +8,7 @@ Project groups should consist of 2 or 3 people that are working on a single mach
   * [Valohai](https://valohai.com/)
   * [Domino](https://www.dominodatalab.com/)
   * [Dataiku](https://www.dataiku.com/)
+  * [DataRobot](https://www.datarobot.com/)
 
 There are cloud offerings from large companies.
   * [IBM Data Science Experience](https://datascience.ibm.com/)
