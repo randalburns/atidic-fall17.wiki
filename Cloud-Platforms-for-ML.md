@@ -19,16 +19,19 @@ Then there are platforms that are cloud deployments of Python and R packages.
 
 In your evaluation, focus on the end-to-end experiment management experience, performance and cost.  It's not just about the ML algorithm.  Any learning task is fine (SVD/PCA, RF, LSA, SVM, decision trees, graphical models, etc.) and any data sets (text, speech, images, signal processing, graphs/networks).  The course will provide some funds to pay for cloud computing.  You will be able to reimburse expenses with a receipt.  Please estimate costs and get approval from Randal before incurring costs.
 
-## Dates, Presentations, Etc.
+## Dates and Deliverables
 
-  * (28.09.2018, 20:00) Turn in a proposal document that describes
+### (Thursday 28.09.2018, 20:00) Proposal Document
+Turn in a formattted PDF document that includes
     * Team members
     * Platforms/frameworks
-    * Algorithm
-    * Dataset
-    * What aspects/features of the cloud platform you plan to evaluate (2 paragraph)
+    * Algorithm description
+    * Dataset description
+    * What aspects/features of the cloud platform you plan to evaluate? (2 paragraph)
       * Why did you choose these aspects?
       * What metrics will you use to evaluate these aspects
     * Why this dataset/algorithm work well in this framework (1 paragraph)
     * What outcomes do you expect based on your current knowledge (1 paragraph)
+Randal will review these proposal and provide feedback by Friday 29.08.2018, 16:00.
 
+### (TBD)  Presentations
