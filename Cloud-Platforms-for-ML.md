@@ -16,3 +16,19 @@ There are cloud offerings from large companies.
 Then there are platforms that are cloud deployments of Python and R packages.
   * [H2O Sparkling Water](https://www.h2o.ai/sparkling-water/)
   * [Anaconda Cloud](https://anaconda.org/)
+
+In your evaluation, focus on the end-to-end experiment management experience, performance and cost.  It's not just about the ML algorithm.  Any learning task is fine (SVD/PCA, RF, LSA, SVM, decision trees, graphical models, etc.) and any data sets (text, speech, images, signal processing, graphs/networks).  The course will provide some funds to pay for cloud computing.  You will be able to reimburse expenses with a receipt.  Please estimate costs and get approval from Randal before incurring costs.
+
+## Dates, Presentations, Etc.
+
+  * (28.09.2018, 20:00) Turn in a proposal document that describes
+    * Team members
+    * Platforms/frameworks
+    * Algorithm
+    * Dataset
+    * What aspects/features of the cloud platform you plan to evaluate (2 paragraph)
+      * Why did you choose these aspects?
+      * What metrics will you use to evaluate these aspects
+    * Why this dataset/algorithm work well in this framework (1 paragraph)
+    * What outcomes do you expect based on your current knowledge (1 paragraph)
+
