@@ -8,9 +8,11 @@ Project groups should consist of 2 or 3 people that are working on a single mach
   * [Valohai](https://valohai.com/)
   * [Domino](https://www.dominodatalab.com/)
   * [Dataiku](https://www.dataiku.com/)
+
 There are cloud offerings from large companies:)
   * [IBM Data Science Experience](https://datascience.ibm.com/)
   * [SAS Cloud Analytics](https://www.sas.com/en_us/solutions/cloud-analytics.html)
+
 Then there are platforms that are cloud deployments of Python and R packages.
   * [H2O Sparkling Water](https://www.h2o.ai/sparkling-water/)
   * [Anaconda Cloud](https://anaconda.org/)
