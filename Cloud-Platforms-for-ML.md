@@ -9,7 +9,7 @@ Project groups should consist of 2 or 3 people that are working on a single mach
   * [Domino](https://www.dominodatalab.com/)
   * [Dataiku](https://www.dataiku.com/)
 
-There are cloud offerings from large companies:)
+There are cloud offerings from large companies.
   * [IBM Data Science Experience](https://datascience.ibm.com/)
   * [SAS Cloud Analytics](https://www.sas.com/en_us/solutions/cloud-analytics.html)
 
