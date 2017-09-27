@@ -39,4 +39,7 @@ Experiences and Conjectures in Distributed Logic. SIGMOD 2010](http://db.cs.berk
       * [F. Niu et al. Hogwild!: A Lock-Free Approach to Parallelizing Stochastic
 Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
   * _Project 2_ [[Cloud Platforms for ML]]
- 
+
+### (28 Septemeber 2017) Go do that Voodoo
+  * _Reading_: 
+      * [H. Pirk et al. Voodoo - A Vector Algebra for Portable Database Performance on Modern Hardware. VLDB, 9(14), 2016.](http://www.vldb.org/pvldb/vol9/p1707-pirk.pdf)
