@@ -43,3 +43,7 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
 ### (28 Septemeber 2017) Go do that Voodoo
   * _Reading_: 
       * [H. Pirk et al. Voodoo - A Vector Algebra for Portable Database Performance on Modern Hardware. VLDB, 9(14), 2016.](http://www.vldb.org/pvldb/vol9/p1707-pirk.pdf)
+
+### (3 November 2017) Guestrin attacks again
+  * _Reading_: 
+      * [T. Chen and C. Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016.](https://arxiv.org/pdf/1603.02754.pdf)
