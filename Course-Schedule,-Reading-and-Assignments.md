@@ -47,3 +47,11 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
 ### (3 November 2017) Guestrin attacks again
   * _Reading_: 
       * [T. Chen and C. Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016.](https://arxiv.org/pdf/1603.02754.pdf)
+
+### MLLib
+ * _Reading_: prepare discussion question for this paper
+      * [Meng et al. MLlib: Machine Learning in Apache Spark. JMLR 17, 2016.](http://www.jmlr.org/papers/volume17/15-237/15-237.pdf)
+ * _Background Reading_: not for discussion, but for context
+      * [Zaharia et al. Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing. NSDI 2012.](https://dl.acm.org/citation.cfm?id=2228301)
+
+      
