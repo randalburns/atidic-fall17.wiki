@@ -48,7 +48,7 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
   * _Reading_: 
       * [T. Chen and C. Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016.](https://arxiv.org/pdf/1603.02754.pdf)
 
-### MLLib
+### (5 November 2017) MLLib
  * _Reading_: prepare discussion question for this paper
       * [Meng et al. MLlib: Machine Learning in Apache Spark. JMLR 17, 2016.](http://www.jmlr.org/papers/volume17/15-237/15-237.pdf)
  * _Background Reading_: not for discussion, but for context
