@@ -44,22 +44,24 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
   * _Reading_: 
       * [H. Pirk et al. Voodoo - A Vector Algebra for Portable Database Performance on Modern Hardware. VLDB, 9(14), 2016.](http://www.vldb.org/pvldb/vol9/p1707-pirk.pdf)
 
-### (3 November 2017) Guestrin attacks again
+### (3 October 2017) Guestrin attacks again
   * _Reading_: 
       * [T. Chen and C. Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016.](https://arxiv.org/pdf/1603.02754.pdf)
 
-### (5 November 2017) MLLib
+### (5 October 2017) MLLib
  * _Reading_: prepare discussion question for this paper
       * [Meng et al. MLlib: Machine Learning in Apache Spark. JMLR 17, 2016.](http://www.jmlr.org/papers/volume17/15-237/15-237.pdf)
  * _Background Reading_: not for discussion, but for context
       * [Zaharia et al. Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing. NSDI 2012.](https://dl.acm.org/citation.cfm?id=2228301)
 
 
-### (10 November 2017) NNs with LSH
+### (10 October 2017) NNs with LSH
  * _Reading_: prepare discussion question for this paper
       * [R Spring and A. Shrivastava. Scalable and Sustainable Deep Learning
 via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
  * _Background Reading_: not for discussion, but for context
       * [Sections 3.3. and 3.4. Leskovec, Rajaraman, and Ullman, Mining of Massive Datasets, Cambridge Unviersity Press, 2014.](http://infolab.stanford.edu/~ullman/mmds/ch3a.pdf)
+
+### (12 October 2017) Projects and Pizza
 
       
