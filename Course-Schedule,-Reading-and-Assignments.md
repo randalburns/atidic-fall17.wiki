@@ -54,4 +54,12 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
  * _Background Reading_: not for discussion, but for context
       * [Zaharia et al. Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing. NSDI 2012.](https://dl.acm.org/citation.cfm?id=2228301)
 
+
+### (10 November 2017) NNs with LSH
+ * _Reading_: prepare discussion question for this paper
+      * [R Spring and A. Shrivastava. Scalable and Sustainable Deep Learning
+via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
+ * _Background Reading_: not for discussion, but for context
+      * [Sections 3.3. and 3.4. Leskovec, Rajaraman, and Ullman, Mining of Massive Datasets, Cambridge Unviersity Press, 2014.](http://infolab.stanford.edu/~ullman/mmds/ch3a.pdf)
+
       
