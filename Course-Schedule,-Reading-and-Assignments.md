@@ -64,4 +64,7 @@ via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
 
 ### (12 October 2017) Projects and Pizza
 
+### (19 October 2017) Tree-based approaches to NN
+  * _Reading_:
+    * [M. Muja and D. Lowe. Scalable Nearest Neighbor Algorithms for High Dimensional Data.  IEEE Trans. PAMI. 36(11), 2014.](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6809191)
       
