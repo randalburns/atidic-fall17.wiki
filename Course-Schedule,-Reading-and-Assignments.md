@@ -69,7 +69,7 @@ via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
     * [M. Muja and D. Lowe. Scalable Nearest Neighbor Algorithms for High Dimensional Data.  IEEE Trans. PAMI. 36(11), 2014.](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6809191)
 
 ### (24 October 2017) Visiting SVM
-  * _Reading_: Write a discussion question on one or both.
+  * _Reading_: Write a discussion question for one or a single question that spans both.
     * [H. P. Graf et al. Parallel Support Vector Machines: The Cascade SVM. NIPS, 2005.](http://papers.nips.cc/paper/2608-parallel-support-vector-machines-the-cascade-svm.pdf)
     * [B. Catanzaro, N. Sundaram, and K. Keutzer. Fast support vector machine training and classification on graphics processors.  ICML, 2008](https://dl.acm.org/citation.cfm?id=1390170)
 
