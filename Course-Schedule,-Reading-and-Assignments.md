@@ -74,3 +74,9 @@ via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
     * [B. Catanzaro, N. Sundaram, and K. Keutzer. Fast support vector machine training and classification on graphics processors.  ICML, 2008](https://dl.acm.org/citation.cfm?id=1390170)
 
       
+### (26 October 2017) Spectral Clustering
+Please read the background carefully. Randal will do a 20 minute review of the 2005 NIPS paper.  Then we will have a 20 minute discussion of the PAMI paper (need a volunteer).  The open discussion.
+ * _Reading_: prepare discussion question for this paper
+      * [W. Y. Chen et al. Parallel Spectral Clustering in Distributed Systems. IEEE Trans PAMI, 33(3), 2011.](http://ieeexplore.ieee.org/abstract/document/5444877/)
+ * _Background Reading_: not for discussion, but for context
+      * [L. Zelnik-Manor and P. Perona. Self-Tuning Spectral Clustering. NIPS 2005.](http://papers.nips.cc/paper/2619-self-tuning-spectral-clustering.pdf)
