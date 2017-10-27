@@ -80,3 +80,8 @@ Please read the background carefully. Randal will do a 20 minute review of the 2
       * [W. Y. Chen et al. Parallel Spectral Clustering in Distributed Systems. IEEE Trans PAMI, 33(3), 2011.](http://ieeexplore.ieee.org/abstract/document/5444877/)
  * _Background Reading_: not for discussion, but for context
       * [L. Zelnik-Manor and P. Perona. Self-Tuning Spectral Clustering. NIPS 2005.](http://papers.nips.cc/paper/2619-self-tuning-spectral-clustering.pdf)
+
+### (31 October 2017) Manifold Learning in _Science_
+In 2000, Science published an issue that contained three consecutive articles that defined manifold learning.
+ * _Reading_: prepare discussion question for any paper or one that spans two or more.
+      * http://www-clmc.usc.edu/publications/T/tenenbaum-Science2000.pdf
