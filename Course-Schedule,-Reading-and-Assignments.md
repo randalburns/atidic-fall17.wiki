@@ -85,3 +85,8 @@ Please read the background carefully. Randal will do a 20 minute review of the 2
 In 2000, Science published an issue that contained three consecutive articles that defined manifold learning.
  * _Reading_: prepare discussion question for any paper or one that spans two or more.
       * http://www-clmc.usc.edu/publications/T/tenenbaum-Science2000.pdf
+
+### (2 November 2017) Pizza and Pitches
+Altough I'm exhausted by a decade of eating pizza with my kids, it seems to be the food of choice at University.  Everyone should prepare a two (or three) slide presentation on what they expect their project proposal to be.  I'm recommending the following format:
+  * Slide 1 (or 1 and 2): Summary of your project.  What the core idea is?  What is innovative or novel?  What you hope to discover?  What data algorithms are you usin?
+  * Slide 2 (or 3): Questions and Feedback.  What are the technical risks?  What are the limitations of your approach?  Does the class have input on your methods/data.  Generate a discussion.
