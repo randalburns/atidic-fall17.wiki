@@ -92,3 +92,6 @@ Altough I'm exhausted by a decade of eating pizza with my kids, it seems to be t
   * Slide 2 (or 3): Questions and Feedback.  What are the technical risks?  What are the limitations of your approach?  Does the class have input on your methods/data.  Generate a discussion.
 
 This is a suggestion as to how I might approach a short pitch deck.  Feel free to ignore, vary, or riff of this theme.  Write the presentation that you think will best accomplish your goals.
+
+### (7 November 2017) CuBLAS
+ * _Reading_: [Dongarra et al. Accelerating Numerical Dense Linear Algebra Calculations with GPUs.   Chapter of Numerical Computations with GPUs. Springer, Cham. 2014](https://link.springer.com/chapter/10.1007/978-3-319-06548-9_1)
