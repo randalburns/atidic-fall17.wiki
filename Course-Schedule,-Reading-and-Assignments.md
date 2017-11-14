@@ -101,3 +101,5 @@ This is a suggestion as to how I might approach a short pitch deck.  Feel free t
  * _Reading_: [N. Bell and M. Garland. Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors. Supercomputing, 2009](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.174.1350&rep=rep1&type=pdf)
   * _Final Project_ [[1 page summary]] due 11/21/2017.
  
+### (16 November 2017) HPC Graph Analysis Rap Battle
+  * Reading:  Sparse-matrix representations (http://journals.sagepub.com/doi/pdf/10.1177/1094342011403516) v. vertex algorithms (https://dl.acm.org/citation.cfm?id=1884675)
