@@ -93,5 +93,11 @@ Altough I'm exhausted by a decade of eating pizza with my kids, it seems to be t
 
 This is a suggestion as to how I might approach a short pitch deck.  Feel free to ignore, vary, or riff of this theme.  Write the presentation that you think will best accomplish your goals.
 
-### (7 November 2017) CuBLAS
+### (9 November 2017) CuBLAS
  * _Reading_: [Dongarra et al. Accelerating Numerical Dense Linear Algebra Calculations with GPUs.   Chapter of Numerical Computations with GPUs. Springer, Cham. 2014](https://link.springer.com/chapter/10.1007/978-3-319-06548-9_1)
+
+
+### (14 November 2017) SpMV
+ * _Reading_: [N. Bell and M. Garland. Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors. Supercomputing, 2009](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.174.1350&rep=rep1&type=pdf)
+  * _Final Project_ [[1 page summary]] due 11/21/2017.
+ 
