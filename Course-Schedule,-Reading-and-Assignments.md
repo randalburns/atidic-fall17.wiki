@@ -103,3 +103,8 @@ This is a suggestion as to how I might approach a short pitch deck.  Feel free t
  
 ### (16 November 2017) Combinatorial BLAS
   * Reading:  Sparse-matrix representations (http://journals.sagepub.com/doi/pdf/10.1177/1094342011403516)
+
+### (27 November 2017) Distributed or Not
+So this is not the easiest paper to read, but the theme is central to a lot of the work that y'all are doing.  Read it with a dose of skepticism, because the developers of these frameworks are not naive about distributed computing.  Should be fun, I will lead the discussion.  This is going to appear at NIPS next month.  The related reading is to provide a graph computing counterpoint.  Browse it for fun.
+  * Reading: [X. Lian _et al._ Can Decentralized Algorithms Outperform Centralized Algorithms? A Case Study for Decentralized Parallel Stochastic Gradient Descent. NIPS 2017.](https://arxiv.org/pdf/1705.09056.pdf)
+  * Related reading: McSherry's HotOS paper on single thread computing https://www.usenix.org/system/files/conference/hotos15/hotos15-paper-mcsherry.pdf.
